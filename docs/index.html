@@ -69,6 +69,8 @@
   .shots img { width: min(46%, 240px); height: auto; border-radius: 22px; border: 1px solid var(--line); box-shadow: var(--shadow); }
   .btn { display: inline-block; background: var(--btn); color: var(--btn-text); text-decoration: none; padding: 14px 28px; border-radius: 999px; font-weight: 700; }
   .btn:hover { opacity: .9; }
+  .soon { cursor: default; }
+  .soon:hover { opacity: 1; }
   .ver { color: var(--muted); font-size: 14px; margin-top: 10px; }
   section { padding: 28px 0; }
   h2 { font-size: 22px; margin: 0 0 14px; }
@@ -117,8 +119,8 @@
     </picture>
     <p class="hello">빈 페이지 앞에서<br>펜이 멈추는 당신에게.</p>
     <p class="lead">무엇을 써야 할지 몰라도 괜찮아요. 오늘 다녀온 곳, 걸은 걸음, 일정과 기분을 모아 밤노트가 첫 문장부터 먼저 써 둘게요. 당신은 읽고, 마음에 안 드는 곳만 고치면 돼요.</p>
-    <a class="btn" id="download" href="https://github.com/dev-fath/bamnote-releases/releases/latest">밤노트 받기</a>
-    <p class="ver" id="ver">무료 · 광고 없음</p>
+    <span class="btn soon">곧 Google Play 에서</span>
+    <p class="ver">무료 · 광고 없음 · 안드로이드 11 이상</p>
   </header>
 
   <section>
@@ -179,7 +181,6 @@
       <div class="card"><h3>캘린더</h3><p>휴대폰 캘린더의 오늘 일정(반복 일정 포함)을 시간 순서대로 일기에 담아요. 보고 싶지 않은 캘린더는 꺼 둘 수 있어요.</p></div>
       <div class="card"><h3>걸음 · 운동</h3><p>헬스 커넥트에서 오늘 걸음 수와 운동 종류 · 시간을 가져와요. 삼성 헬스 같은 앱의 기록이 그대로 이어지고, 평소보다 많이 걸었는지도 알려 줘요.</p></div>
       <div class="card"><h3>다녀온 곳 · 지도</h3><p>머문 곳을 「역삼1동」 같은 동네 이름으로 묶고, 처음 가 본 곳도 알려 줘요. 「집」 · 「회사」 처럼 좋아하는 이름을 붙이고, 오늘 지나온 길을 지도로 다시 봐요.</p></div>
-      <div class="card"><h3>사진</h3><p>오늘 찍은 사진의 시간과 장수, 찍은 곳을 기록으로 담아요. 메모에 사진을 붙여 둘 수도 있어요.</p></div>
     </div>
     <p class="note">모두 고를 수 있어요. 허락하지 않은 기록은 빼고, 기분과 메모만으로도 일기를 써요. 동네 이름은 앱에 담긴 지도 자료로 휴대폰 안에서 찾아서, 내 위치가 밖으로 나가지 않아요.</p>
   </section>
@@ -191,7 +192,6 @@
       <div class="card"><h3>내 마음에 드는 말투로</h3><p>담백한 일기체, 다정한 해요체, 친구 반말, 조선시대 일기. 원하는 말투를 골라요.</p></div>
       <div class="card"><h3>홈 화면 위젯</h3><p>「오늘 한 줄 남기기」 · 「오늘의 한 마디」 위젯으로 앱을 열지 않고도 한 줄을 남겨요.</p></div>
       <div class="card"><h3>메모 한 줄이면 충분해요</h3><p>틈틈이 적은 한 줄을 일기 속 문장으로 자연스럽게 풀어 써요.</p></div>
-      <div class="card"><h3>더 풍성한 문장</h3><p>AI가 되는 휴대폰이라면 일기를 한층 풍성하게 다시 써요. 글은 휴대폰 안에서만 만들어져요.</p></div>
       <div class="card"><h3>오늘의 기도 · 하루 마무리</h3><p>종교를 고르면 그날에 맞춘 기도 한 줄을, 아니라면 하루를 마무리하는 한 줄을 일기 아래 남겨요.</p></div>
       <div class="card"><h3>지난날 돌아보기</h3><p>한 주, 한 달 동안의 기분과 걸음, 자주 간 곳을 한눈에 모아 보고, 그 기간의 기분에 맞춘 한마디로 마무리해요.</p></div>
       <div class="card"><h3>잠금 · 테마</h3><p>지문이나 화면 잠금으로 일기를 잠가요. 낮엔 밝게, 밤엔 어둡게 시간 따라 바뀌고, 하나로 고정할 수도 있어요.</p></div>
@@ -200,49 +200,25 @@
   </section>
 
   <section>
-    <h2>설치하기</h2>
-    <div class="sheet">
-      <ol>
-        <li>휴대폰에서 이 페이지를 열고 <b>밤노트 받기</b>를 눌러요.</li>
-        <li>받은 파일을 열어 설치해요. 처음 한 번은 「이 출처 허용」을 켜 달라고 물어봐요.</li>
-        <li>「앱 검사」 창이 뜨면 보내도, 건너뛰어도 괜찮아요.</li>
-        <li>설치한 뒤 설정 → 정보에서 「설치 허용 켜기」를 한 번 눌러 두면, 새 버전이 나올 때 알아서 바꿔 끼워 둘게요.</li>
-      </ol>
-      <p class="note" style="margin-bottom:0">안드로이드 11 이상 휴대폰에서 쓸 수 있어요.</p>
-    </div>
-  </section>
-
-  <section>
     <h2>내 하루는 내 휴대폰에만</h2>
     <div class="sheet">
       <p style="margin-top:0">일기와 기분, 메모, 다녀온 곳은 모두 이 휴대폰에만 남아요. 누구도 대신 모아 가지 않아요.</p>
+      <p>다녀온 곳을 일기에 쓰려고, 위치를 허락하면 밤노트는 머문 장소 기록과 하루 이동 지도를 위해 <b>앱이 닫혀 있거나 사용하지 않을 때도 위치 정보를 수집</b>해요. 10분 남짓마다, 움직일 때는 500m쯤마다 대략의 위치를 휴대폰에 남겨 200m 안에 오래 머문 곳을 묶어요. 위치 기록은 밖으로 보내지 않고, 원본은 30일이 지나면 지워요. 허락하지 않아도 일기는 써지고, 설정 → 데이터 출처 → 위치나 휴대폰 설정에서 언제든 끌 수 있어요.</p>
       <p>휴대폰을 바꿀 때는 설정에서 백업 파일을 만들어 새 휴대폰에서 불러오면 그대로 이어서 쓸 수 있어요.</p>
-      <p style="margin-bottom:0">어떤 정보를 쓰는지 궁금하다면 <a href="privacy.html">데이터 사용 안내</a>를 읽어 보세요.</p>
+      <p style="margin-bottom:0">어떤 정보를 쓰는지 궁금하다면 <a href="privacy.html">개인정보처리방침</a>을 읽어 보세요. 궁금한 점은 <a href="mailto:fath.dev.777@gmail.com">fath.dev.777@gmail.com</a> 으로 보내 주세요.</p>
     </div>
   </section>
 
   <section class="closing">
     <p class="hello">오늘 밤, 첫 줄은<br>밤노트가 쓸게요.</p>
-    <a class="btn" href="https://github.com/dev-fath/bamnote-releases/releases/latest" id="download2">밤노트 받기</a>
+    <span class="btn soon">곧 Google Play 에서</span>
   </section>
 
   <footer>
-    <p><a href="https://github.com/dev-fath/bamnote-releases/releases">모든 버전</a> · <a href="privacy.html">데이터 사용 안내</a></p>
+    <p><a href="privacy.html">개인정보처리방침</a> · <a href="mailto:fath.dev.777@gmail.com">fath.dev.777@gmail.com</a></p>
     <p>행정동 경계: 통계청 SGIS(공공누리 제1유형) 가공 vuski/admdongkor (CC BY 4.0) · 지도 © OpenStreetMap 기여자</p>
+    <p>Google Play 는 Google LLC 의 상표입니다.</p>
   </footer>
 </div>
-<script>
-  // 최신 버전과 설치 파일 주소를 가져와 버튼에 넣는다. 실패하면 릴리스 페이지로 그대로 둔다.
-  fetch("https://api.github.com/repos/dev-fath/bamnote-releases/releases/latest")
-    .then(function (r) { return r.ok ? r.json() : null; })
-    .then(function (rel) {
-      if (!rel) return;
-      var apk = (rel.assets || []).filter(function (a) { return /\.apk$/.test(a.name); })[0];
-      if (apk) ["download", "download2"].forEach(function (id) { document.getElementById(id).href = apk.browser_download_url; });
-      var v = (rel.tag_name || "").replace(/^v/, "");
-      if (v) document.getElementById("ver").textContent = "무료 · 광고 없음 · 최신 " + v;
-    })
-    .catch(function () {});
-</script>
 </body>
 </html>
