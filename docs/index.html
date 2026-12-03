@@ -72,6 +72,14 @@
   .soon { cursor: default; }
   .soon:hover { opacity: 1; }
   .ver { color: var(--muted); font-size: 14px; margin-top: 10px; }
+  /* 테스터 신청 — 「곧 Google Play 에서」 보다 한 단계 낮은 테두리 버튼 */
+  .btn-line { margin-top: 12px; padding: 10px 24px; background: transparent; color: var(--text); border: 1.5px solid var(--text); font-size: 15px; }
+  .btn-line:hover { opacity: 1; background: var(--code); }
+  .how { color: var(--muted); font-size: 14px; line-height: 1.75; margin: 10px 0 0; }
+  .how .nw { white-space: nowrap; }
+  .join ol { list-style: none; padding: 0; }
+  .join li { margin: 0 0 14px; }
+  .join .url { font-size: 15px; overflow-wrap: anywhere; }
   section { padding: 28px 0; }
   h2 { font-size: 22px; margin: 0 0 14px; }
   .sheet { background: var(--sheet); border: 0; border-radius: 18px; padding: 24px; box-shadow: var(--shadow); }
@@ -120,6 +128,8 @@
     <p class="hello">빈 페이지 앞에서<br>펜이 멈추는 당신에게.</p>
     <p class="lead">무엇을 써야 할지 몰라도 괜찮아요. 오늘 다녀온 곳, 걸은 걸음, 일정과 기분을 모아 밤노트가 첫 문장부터 먼저 써 둘게요. 당신은 읽고, 마음에 안 드는 곳만 고치면 돼요.</p>
     <span class="btn soon">곧 Google Play 에서</span>
+    <div><a class="btn btn-line" href="https://groups.google.com/g/bamnote-tester" target="_blank" rel="noopener" onclick="location.hash='join'">테스터 신청하기</a></div>
+    <p class="how">① 구글 계정으로 로그인한 뒤 그룹에 가입하면 신청 끝<br>② 며칠 안에 Play 에서 설치할 수 있어요<span class="nw">(안드로이드 · 구글 계정 필요)</span></p>
     <p class="ver">무료 · 광고 없음 · 안드로이드 11 이상</p>
   </header>
 
@@ -209,9 +219,24 @@
     </div>
   </section>
 
+  <section class="join" id="join">
+    <h2>「밤노트」 비공개 테스트 참여 방법</h2>
+    <div class="sheet">
+      <ol>
+        <li>0) 먼저 테스터 그룹에 가입해 주세요(구글 계정으로 로그인 후 가입)<br><a class="url" href="https://groups.google.com/g/bamnote-tester" target="_blank" rel="noopener">https://groups.google.com/<wbr>g/<wbr>bamnote-tester</a></li>
+        <li>1) 이 링크를 열어 「테스터 되기」를 눌러 주세요<br><a class="url" href="https://play.google.com/apps/testing/com.devfath.bamnote" target="_blank" rel="noopener">https://play.google.com/<wbr>apps/<wbr>testing/<wbr>com.devfath.bamnote</a></li>
+        <li>2) 그다음 아래 Play 스토어에서 설치하면 끝입니다.<br><a class="url" href="https://play.google.com/store/apps/details?id=com.devfath.bamnote" target="_blank" rel="noopener">https://play.google.com/<wbr>store/<wbr>apps/<wbr>details<wbr>?id=com.devfath.bamnote</a></li>
+        <li style="margin-bottom:0">3) 2주 동안 지우지만 말고 생각날 때 열어 봐 주세요. 불편한 점은 그룹 가입 때 받은 메일에 답장으로 알려 주세요.</li>
+      </ol>
+    </div>
+    <p class="note">※ 안드로이드 폰에서, 그룹에 가입한 구글 계정으로 Play 스토어에 로그인돼 있어야 해요.</p>
+  </section>
+
   <section class="closing">
     <p class="hello">오늘 밤, 첫 줄은<br>밤노트가 쓸게요.</p>
     <span class="btn soon">곧 Google Play 에서</span>
+    <div><a class="btn btn-line" href="https://groups.google.com/g/bamnote-tester" target="_blank" rel="noopener">테스터 신청하기</a></div>
+    <p class="how">① 구글 계정으로 로그인한 뒤 그룹에 가입하면 신청 끝<br>② 며칠 안에 Play 에서 설치할 수 있어요<span class="nw">(안드로이드 · 구글 계정 필요)</span></p>
   </section>
 
   <footer>
